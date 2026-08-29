@@ -1,0 +1,28 @@
+# Environment & Local Configuration
+.env
+.env.*
+!.env.example
+*.env
+
+# Dependencies
+venv/
+.venv/
+env/
+node_modules/
+__pycache__/
+*.pyc
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+
+# Credentials & Secrets
+*.pem
+*.key
+credentials.json
+*.p12
+
+# OS generated files
+.DS_Store
+Thumbs.db
